@@ -2637,19 +2637,56 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "The founding members of the society that became the Royal Society",
+      "exactHistoricalDate": "November 28, 1660",
+      "headline": "The Meeting That Gave Experimental Science a Home",
+      "deck": "At Gresham College, twelve natural philosophers proposed a regular association for promoting experimental philosophy.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "The founding meeting took place at Gresham College in London after a lecture by Christopher Wren.",
+      "lore": "The meeting was an organizational beginning, not yet the formally chartered Royal Society. The institution received its first charter in 1662.",
+      "body": "<p>On November 28, 1660, twelve natural philosophers met at Gresham College in London after a lecture by Christopher Wren. The group agreed to create a regular association devoted to experimental philosophy.</p><p>The minutes recorded a proposed “Colledge for the Promoting of Physico Mathematicall Experimentall learning.” The members agreed to meet weekly during academic terms and to continue meeting during vacations. John Wilkins was appointed chairman, William Ball treasurer, and John Croone register, although Croone was absent.</p><p>The meeting also included a list of 41 people considered suitable to invite to join the new association. Its surviving minutes document a deliberate plan for continuing organization, while also showing that the group was not yet a formally chartered royal institution. The first charter came in 1662.</p>",
+      "wrongBelief": "The founders explicitly expected that England could emulate voluntary academies in other countries and use a regular association to promote experimental philosophy.",
+      "evidence": "The surviving first-meeting minutes demonstrate who participated, the proposed purpose of the association, its intended meeting schedule, its initial officers, and a list of prospective members. They provide evidence that the founders deliberately organized a continuing scientific association. They do not by themselves demonstrate that the later Royal Society was already fully constituted, formally chartered, or operating with all of its later procedures on November 28, 1660.",
+      "primarySource": [
+        "Royal Society, Journal Book Original, JBO/1/1: official minutes of the ordinary meeting held on November 28, 1660.",
+        "Royal Society archival record, JBO/1: Journal Book of the Royal Society, minutes from 1660 to 1663.",
+        "Royal Society, digital edition of the early Journal Books and accompanying historical commentary."
+      ],
+      "editorialRecord": {
+        "publishedDate": "2026-11-28",
+        "validationScore": 100.0,
+        "verifiedClaims": [
+          "The date, location, lecture by Christopher Wren, and participation of twelve natural philosophers are supported by the Royal Society's historical account and archival record. ([royalsociety.org](https://royalsociety.org/about-us/who-we-are/history/))",
+          "The proposed association, its purpose of promoting experimental philosophy, weekly meeting schedule, vacation arrangements, officer appointments, and list of 41 prospective members are supported by the official minutes. ([catalogues.royalsociety.org](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=JBO%2F1%2F1&src=CalmView.Catalog&utm_source=openai))",
+          "The article accurately presents the meeting as an organizational beginning rather than the already chartered Royal Society; the first Royal Charter followed in 1662. ([royalsociety.org](https://royalsociety.org/about-us/who-we-are/history/))",
+          "The statement that the founders expected to emulate voluntary academies in other countries is supported by the minutes and Royal Society commentary. ([catalogues.royalsociety.org](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=JBO%2F1%2F1&src=CalmView.Catalog&utm_source=openai))",
+          "The article appropriately limits the evidence to what the surviving minutes demonstrate and does not exaggerate the meeting's institutional status or later procedures. ([catalogues.royalsociety.org](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=JBO&src=CalmView.Catalog))"
+        ],
+        "warnings": [],
+        "researchSources": [
+          "Royal Society, Journal Book Original, JBO/1/1: official minutes of the ordinary meeting held on November 28, 1660. ([catalogues.royalsociety.org](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=JBO%2F1%2F1&src=CalmView.Catalog&utm_source=openai))",
+          "Royal Society archival record, JBO/1: Journal Book of the Royal Society, minutes from 1660 to 1663. ([catalogues.royalsociety.org](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=JBO%2F1&src=CalmView.Catalog&utm_source=openai))",
+          "Royal Society, digital edition of the early Journal Books and accompanying historical commentary. ([royalsociety.org](https://www.royalsociety.org/blog/2021/11/on-this-day/?utm_source=openai))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "“since their light could not arrive at us; ... we could have no information from sight”",
-    "author": "John Michell, “On the means of discovering the distance, magnitude, &c. of the fixed stars...,” read to the Royal Society on November 27, 1783."
+    "text": "a Colledge for the Promoting of Physico Mathematicall Experimentall learning",
+    "author": "Minutes of the Royal Society's first recorded meeting, November 28, 1660, Journal Book Original JBO/1/1"
   },
   "onThisDay": {
-    "title": "The Star That Could Not Be Seen",
-    "copy": "On November 27, 1783, the Royal Society heard John Michell’s proposal for “dark stars”: objects so massive that their light could not escape their own gravity. The idea rested on eighteenth-century Newtonian physics and was not an observation, but it introduced a striking possibility—that the heavens might contain powerful bodies invisible to sight yet detectable through their effects on visible companions."
+    "title": "The Meeting That Gave Experimental Science a Home",
+    "copy": "On November 28, 1660, twelve natural philosophers gathered at Gresham College in London after a lecture by Christopher Wren. They proposed a regular association for promoting experimental philosophy, agreed to meet weekly, appointed officers, and drew up a list of prospective members. The group was not yet the fully chartered Royal Society, but this meeting supplied its institutional beginning."
   },
   "instrument": {
-    "title": "The Telescope and Prism as Stellar Probes",
-    "copy": "Michell’s paper treated the telescope and prism as instruments for studying how gravity might affect starlight. His proposed astronomical test was never a successful detection of a dark star, but it reflected an important historical shift: instruments could be used not only to see celestial bodies directly, but also to infer unseen bodies from changes in light and orbital motion."
+    "title": "The Journal Book That Recorded a Scientific Institution at Birth",
+    "copy": "The first Journal Book of the Royal Society is not an experimental device but a documentary instrument: its surviving minutes preserve the founders' names, plans, appointments, and stated purpose. Because the meeting was recorded contemporaneously, the volume provides direct evidence for how the association began and what its founders intended."
   },
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
 };

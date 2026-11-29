@@ -2674,19 +2674,57 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "Thomas Edison",
+      "exactHistoricalDate": "November 29, 1877",
+      "headline": "The Sketch That Set the Phonograph in Motion",
+      "deck": "At Menlo Park, Thomas Edison dated and commissioned the cylinder phonograph design that machinist John Kruesi would build.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "Edison’s November 29, 1877, design specified a cylinder phonograph using tinfoil to record and reproduce sound.",
+      "lore": "The surviving design marks the moment when Edison’s idea for recording and reproducing speech became a commission for a purpose-built instrument. The machine itself was completed in early December, and its first public demonstration followed on December 7, 1877.",
+      "body": "<p>On November 29, 1877, Thomas Edison produced the surviving design associated with the cylinder tinfoil phonograph at his Menlo Park laboratory in New Jersey. He handed the design to John Kruesi, an Edison laboratory machinist, for construction, with Charles Batchelor serving as Edison’s chief assistant.</p><p>The design called for sound to be recorded and reproduced through a moving cylinder covered with tinfoil. A vibrating diaphragm and stylus would impress a trace onto the cylinder, and the trace could then be retraced so that speech would be heard again. The drawing therefore marked a transition from laboratory speculation toward an instrument designed to make sound return.</p><p>Kruesi’s construction was completed in early December, not on November 29. The resulting phonograph was publicly demonstrated at the offices of <em>Scientific American</em> in New York on December 7, 1877, and was reported in the magazine on December 22. Edison filed for a phonograph patent on December 24, 1877; the patent was issued on February 19, 1878.</p><p>The November 29 design demonstrates that Edison had specified a cylinder phonograph and commissioned its construction. It does not demonstrate that a completed machine, a successful recording, or a public demonstration occurred that day. The original 1877 tinfoil recording was not preserved.</p>",
+      "wrongBelief": "The documented expectation was that vibrations from spoken words could be impressed onto a moving surface and then retraced so that speech would be heard again.",
+      "evidence": "Edison’s surviving November 29 design, laboratory records concerning Kruesi’s construction work, and the contemporary <em>Scientific American</em> report document a progression from design to working instrument. Together, they show that Edison had specified the cylinder phonograph by November 29 and that a functioning machine existed by early December. They do not show that the machine was completed, that a successful recording was made, or that a public demonstration occurred on November 29.",
+      "primarySource": "Edison’s surviving cylinder-phonograph design dated November 29, 1877; Charles Batchelor’s laboratory recollection of Edison’s recording-and-playback idea; and the contemporary <em>Scientific American</em> account of the December 7, 1877, demonstration, published December 22, 1877.",
+      "editorialRecord": {
+        "publishedDate": "2026-11-29",
+        "validationScore": 100.0,
+        "verifiedClaims": [
+          "Thomas Edison produced and dated the surviving cylinder-phonograph design on November 29, 1877.",
+          "The design was associated with Edison’s Menlo Park laboratory in New Jersey.",
+          "Edison commissioned laboratory machinist John Kruesi to construct the machine.",
+          "The design specified a moving cylinder covered with tinfoil for recording and reproducing sound.",
+          "The machine was completed in early December rather than on November 29.",
+          "The phonograph was publicly demonstrated at the offices of Scientific American in New York on December 7, 1877, and reported in the magazine on December 22.",
+          "Edison filed for a phonograph patent on December 24, 1877, and the patent was issued on February 19, 1878.",
+          "The article correctly distinguishes the November 29 design from the later completed machine, successful recording, and public demonstration.",
+          "The original 1877 tinfoil recording was not preserved.",
+          "The article accurately describes the documented recording-and-retracing expectation without claiming that the November 29 design itself proved a completed or demonstrated capability."
+        ],
+        "warnings": [],
+        "researchSources": [
+          "Edison’s surviving cylinder-phonograph design dated November 29, 1877, preserved through the Thomas Edison National Historical Park collections and discussed by the Library of Congress. ([thomasedisonbiography.com](https://thomasedisonbiography.com/from-tinfoil-to-records-how-edisons-phonograph-built-a-recording-industry/?utm_source=openai))",
+          "Charles Batchelor’s laboratory recollection of Edison’s early recording-and-playback idea, reproduced by the National Park Service. ([nps.gov](https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm?utm_source=openai))",
+          "Contemporary Scientific American account of Edison’s December 7, 1877, demonstration in New York, published December 22, 1877. ([loc.gov](https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/?utm_source=openai))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "a Colledge for the Promoting of Physico Mathematicall Experimentall learning",
-    "author": "Minutes of the Royal Society's first recorded meeting, November 28, 1660, Journal Book Original JBO/1/1"
+    "text": "“Mr. Thomas A. Edison recently came into this office, placed a little machine on our desk, turned a crank.”",
+    "author": "Scientific American, report of Edison’s December 7, 1877, demonstration, published December 22, 1877"
   },
   "onThisDay": {
-    "title": "The Meeting That Gave Experimental Science a Home",
-    "copy": "On November 28, 1660, twelve natural philosophers gathered at Gresham College in London after a lecture by Christopher Wren. They proposed a regular association for promoting experimental philosophy, agreed to meet weekly, appointed officers, and drew up a list of prospective members. The group was not yet the fully chartered Royal Society, but this meeting supplied its institutional beginning."
+    "title": "The Sketch That Set the Phonograph in Motion",
+    "copy": "On November 29, 1877, Thomas Edison produced the design for a cylinder phonograph and handed it to John Kruesi, a machinist at Edison’s Menlo Park laboratory. The drawing was not yet a working machine, and the first public demonstration came in December, but it captured the decisive moment when recorded speech moved from laboratory speculation toward an instrument that could make sound return."
   },
   "instrument": {
-    "title": "The Journal Book That Recorded a Scientific Institution at Birth",
-    "copy": "The first Journal Book of the Royal Society is not an experimental device but a documentary instrument: its surviving minutes preserve the founders' names, plans, appointments, and stated purpose. Because the meeting was recorded contemporaneously, the volume provides direct evidence for how the association began and what its founders intended."
+    "title": "Edison’s Tinfoil Cylinder Phonograph",
+    "copy": "The 1877 phonograph joined a vibrating diaphragm and stylus to a rotating cylinder covered with tinfoil. Its historical importance lay not simply in making a visible trace of sound, but in reproducing that recorded trace as audible speech. The early tinfoil medium was fragile and temporary, and the original 1877 recording no longer survives."
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 };

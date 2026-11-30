@@ -2712,19 +2712,63 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "Joseph A. Bloomer, U.S. Air Force",
+      "exactHistoricalDate": "November 30, 1954",
+      "headline": "The Meteorite That Came Through Ann Hodges’s Roof",
+      "deck": "A documented fall near Sylacauga connected a witnessed fireball, a damaged home, recovered extraterrestrial material, and a human injury.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "No image accompanies this edition.",
+      "lore": "On November 30, 1954, a stony meteorite fragment fell through the roof of Ann and Eugene Hodges’s home in Oak Grove, near Sylacauga, Alabama. It struck a radio console before hitting Ann Hodges as she rested on a couch. She survived with bruising.",
+      "body": "<p>On November 30, 1954, a meteorite fell near Sylacauga, in Talladega County, Alabama. One fragment passed through the roof of the Hodges home, struck a radio console, and then hit Ann Elizabeth Hodges while she was resting on a couch.</p><p>The unusual report prompted investigation by U.S. Air Force personnel. The object was initially collected for examination after being reported as something that had fallen from the sky. Technical officials later identified it as a meteorite. A contemporary Air Force record placed the Hodges fragment’s weight at approximately 8 pounds 8 ounces.</p><p>The physical evidence included the damaged roof, the radio console, the recovered stone, eyewitness reports, and Hodges’s documented injury. Julius Kempis McKinney recovered a second fragment nearby on December 1, 1954. The Hodges fragment is held by the Alabama Museum of Natural History, while the McKinney fragment entered the Smithsonian collections.</p><blockquote>“The object which had fallen from the sky through the roof of Mrs. Hodges' home was ... determined to be a meteorite by competent technical officials.”</blockquote><p>The fall was later entered into the official Meteoritical Bulletin as Sylacauga. It is generally described in meteoritical literature as the first well-authenticated instance of a human being struck by a meteorite, though the evidence does not establish that no less-documented person had ever previously been hit by meteoritic material.</p>",
+      "wrongBelief": "The documented institutional expectation was not that the object was certainly a meteorite; officials treated the unusual airborne event as a potential menace requiring investigation under the Air Force’s unidentified-flying-object program.",
+      "evidence": "The event demonstrated that a recovered stone had passed through the Hodges home and that Ann Hodges was injured during the impact sequence. Air Force technical officials identified the stone as a meteorite, and the fall was entered into the official Meteoritical Bulletin as Sylacauga. The evidence supports calling it the first well-authenticated human meteorite strike, but it does not prove that no earlier, less-documented person had ever been hit by meteoritic material.",
+      "primarySource": "U.S. Air Force case material concerning the Sylacauga object; the official Meteoritical Bulletin entry for Sylacauga; and contemporary newspaper coverage from December 1, 1954.",
+      "editorialRecord": {
+        "publishedDate": "2026-11-30",
+        "validationScore": 98.0,
+        "verifiedClaims": [
+          "The date, November 30, 1954, is correct.",
+          "The location—Oak Grove near Sylacauga in Talladega County, Alabama—is correct.",
+          "The meteorite passed through the Hodges home's roof, struck a radio console, and injured Ann Elizabeth Hodges while she was resting on a couch.",
+          "Ann Hodges survived with bruising.",
+          "U.S. Air Force personnel investigated the report, and technical officials later identified the object as a meteorite.",
+          "The Hodges fragment's reported weight of approximately 8 pounds 8 ounces is supported by contemporary Air Force material.",
+          "Julius Kempis McKinney recovered a second fragment on December 1, 1954.",
+          "The Hodges fragment is held by the Alabama Museum of Natural History, and the McKinney fragment entered the Smithsonian collections.",
+          "The event was entered in the official Meteoritical Bulletin as Sylacauga.",
+          "The description of the event as the first well-authenticated or documented human meteorite strike is appropriately qualified and does not claim that earlier undocumented cases were impossible.",
+          "The discussion of the Air Force's initial uncertainty and UFO-program investigation is consistent with the dossier.",
+          "The quoted statement is supported by the dossier and is correctly attributed to Joseph A. Bloomer's December 1954 Air Force memorandum.",
+          "The radio is correctly described as household property rather than a scientific instrument and as physical evidence relevant to reconstructing the impact path."
+        ],
+        "warnings": [
+          "The article's references are described generically rather than given as full bibliographic citations; publication should retain or attach the underlying Air Force, Meteoritical Bulletin, and newspaper records.",
+          "The phrase \"witnessed fireball\" appears in the deck but is not developed in the body. It is supported by the dossier, but the article does not identify the witnesses or explain the evidence."
+        ],
+        "researchSources": [
+          "U.S. Air Force case material concerning the Sylacauga object, including the December 2, 1954 report identifying it as an aerolite and the later memorandum stating that technical officials determined it was a meteorite. ([ufoeuap.com.br](https://www.ufoeuap.com.br/casos/sylacauga-meteorito-casa-hodges-1954/?utm_source=openai))",
+          "The official Meteoritical Bulletin entry for the Sylacauga meteorite, which records its 1954 fall and recognized meteorite status. ([lpi.usra.edu](https://www.lpi.usra.edu/meteor/metbull.cfm?ants=&browse=&categ=All&code=23773&country=United+States&falls=&lrec=1000&map=ge&mblist=All&nwas=&phot=no&pnt=Normal+table&rect=&sea=&sfor=names&snew=0&srt=type&strewn=no&stype=contains&valids=&utm_source=openai))",
+          "Contemporary newspaper coverage from December 1, 1954, reporting the injury, recovery of the stone, and Air Force involvement. ([oregonnews.uoregon.edu](https://oregonnews.uoregon.edu/lccn/sn96088460/1954-12-01/ed-1/seq-1.pdf?utm_source=openai))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "“Mr. Thomas A. Edison recently came into this office, placed a little machine on our desk, turned a crank.”",
-    "author": "Scientific American, report of Edison’s December 7, 1877, demonstration, published December 22, 1877"
+    "text": "The object which had fallen from the sky through the roof of Mrs. Hodges' home was ... determined to be a meteorite by competent technical officials.",
+    "author": "Joseph A. Bloomer, lieutenant colonel, U.S. Air Force, memorandum concerning the Alabama meteorite, December 1954"
   },
   "onThisDay": {
-    "title": "The Sketch That Set the Phonograph in Motion",
-    "copy": "On November 29, 1877, Thomas Edison produced the design for a cylinder phonograph and handed it to John Kruesi, a machinist at Edison’s Menlo Park laboratory. The drawing was not yet a working machine, and the first public demonstration came in December, but it captured the decisive moment when recorded speech moved from laboratory speculation toward an instrument that could make sound return."
+    "title": "The Meteorite That Came Through Ann Hodges’s Roof",
+    "copy": "On November 30, 1954, a meteorite fell near Sylacauga, Alabama, and one fragment crashed through the roof of Ann Hodges’s home. It struck a radio console before hitting Hodges, who survived with bruising. The Air Force investigated the unusual report, identified the recovered stone as a meteorite, and helped preserve one of the best-documented records of a human encounter with material from space."
   },
   "instrument": {
-    "title": "Edison’s Tinfoil Cylinder Phonograph",
-    "copy": "The 1877 phonograph joined a vibrating diaphragm and stylus to a rotating cylinder covered with tinfoil. Its historical importance lay not simply in making a visible trace of sound, but in reproducing that recorded trace as audible speech. The early tinfoil medium was fragile and temporary, and the original 1877 recording no longer survives."
+    "title": "The Radio That Helped Reconstruct the Fall",
+    "copy": "The console radio was not a scientific instrument, but it became an important physical witness to the event. Accounts describe the meteorite striking the radio before reaching Ann Hodges. Along with the roof damage, the recovered stone, eyewitness reports, and Air Force examination, the damaged household object helped establish the documented path of the impact."
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 };

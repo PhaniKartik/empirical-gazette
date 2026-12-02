@@ -2756,19 +2756,56 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "Enrico Fermi",
+      "exactHistoricalDate": "December 2, 1942",
+      "headline": "The Pile Beneath the Stands Goes Critical",
+      "deck": "At the University of Chicago, Chicago Pile-1 achieved the first controlled, self-sustaining nuclear chain reaction.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "No image accompanies this edition.",
+      "lore": "A coded telephone message carried the news: \"Jim, you'll be interested to know that the Italian navigator has just landed in the new world.\"",
+      "body": "<p>On December 2, 1942, beneath the West Stands of Stagg Field at the University of Chicago, Enrico Fermi and scientists of the Metallurgical Laboratory achieved the first controlled, self-sustaining nuclear chain reaction. Their reactor, Chicago Pile-1, was built in a squash court under Fermi's direction.</p><p>The reaction became self-sustaining during the afternoon, with historical accounts placing the decisive moment at approximately 3:20–3:25 p.m. Chicago time. Monitoring instruments registered the growing neutron activity, while the laboratory notebook recorded the reactor's changing response as the controls were adjusted.</p><p>Arthur Holly Compton, who oversaw the Metallurgical Laboratory, reported the success to James Conant in a coded telephone message. The experiment was conducted in strict secrecy during World War II as part of an effort to investigate the military potential of nuclear fission.</p><p>Chicago Pile-1 demonstrated that a human-built reactor could sustain and control a nuclear fission chain reaction. It did not, by itself, produce an atomic bomb or establish a commercial power station, but it provided a foundation for later reactor research and helped influence the development of the Manhattan Project.</p>",
+      "wrongBelief": "Immediately before the test, the scientists hoped that the atomic chain reaction would develop; the documented expectation was hope rather than certainty.",
+      "evidence": "The surviving laboratory notebook recorded the reactor's response as the controls were adjusted, and the monitoring instruments registered increasing neutron activity. Together, the record showed that the reaction continued rather than fading away, demonstrating a controlled, self-sustaining chain reaction. The event did not, by itself, produce an atomic bomb or establish a commercial power station.",
+      "primarySource": "Manhattan Project Notebook, December 2, 1942, Records of the Atomic Energy Commission, Record Group 326, National Archives.",
+      "editorialRecord": {
+        "publishedDate": "2026-12-02",
+        "validationScore": 97.0,
+        "verifiedClaims": [
+          "The date, location, reactor name, and achievement are accurate: Chicago Pile-1 achieved the first controlled, self-sustaining nuclear chain reaction on December 2, 1942, beneath the West Stands of Stagg Field at the University of Chicago. ([archives.gov](https://www.archives.gov/milestone-documents/manhattan-project-notebook?utm_source=openai))",
+          "Enrico Fermi directed the experiment and the reactor was built by scientists of the Metallurgical Laboratory. ([archives.gov](https://www.archives.gov/milestone-documents/manhattan-project-notebook?utm_source=openai))",
+          "The approximate time range of 3:20–3:25 p.m. is supported by historical accounts, although some sources distinguish between the onset of sustained reaction and later official time conventions. ([energy.gov](https://www.energy.gov/ne/articles/first-reactor?utm_source=openai#page=10))",
+          "The squash-court setting, monitoring instruments, control rods, and laboratory notebook are historically supported. ([archives.gov](https://www.archives.gov/milestone-documents/manhattan-project-notebook?utm_source=openai))",
+          "Arthur Holly Compton oversaw the Metallurgical Laboratory and reported the result to James B. Conant using the coded telephone message described in the article. ([history.aip.org](https://history.aip.org/exhibits/gap/Compton/Compton.html?utm_source=openai))",
+          "The article appropriately distinguishes the demonstrated achievement from later outcomes: CP-1 did not produce an atomic bomb or a commercial power station. Its success demonstrated controlled release and sustainment of nuclear energy and supported later reactor research. ([archives.gov](https://www.archives.gov/milestone-documents/manhattan-project-notebook?utm_source=openai))",
+          "The statement that the scientists hoped, rather than knew with certainty, that the chain reaction would develop is supported by Compton's firsthand recollection. ([history.aip.org](https://history.aip.org/exhibits/mod/fission/fission1/09.html?utm_source=openai))"
+        ],
+        "warnings": [
+          "The phrase \"helped influence the development of the Manhattan Project\" is somewhat imprecise chronologically: Chicago Pile-1 was itself a Manhattan Project undertaking. Consider revising to \"was a major milestone within the Manhattan Project and laid the foundation for later reactor research.\""
+        ],
+        "researchSources": [
+          "Manhattan Project Notebook, December 2, 1942, Records of the Atomic Energy Commission, Record Group 326, National Archives. The notebook records the reactor's response during the historic test. ([archives.gov](https://www.archives.gov/milestone-documents/manhattan-project-notebook?utm_source=openai))",
+          "Enrico Fermi, 'The Chain-Reacting Pile,' a wartime technical account preserved in the Department of Energy's Manhattan Project historical records. Fermi's account states that the first chain reaction was obtained on December 2, 1942. ([osti.gov](https://www.osti.gov/opennet/manhattan-project-history/publications/LANLOppenheimerYears.pdf?utm_source=openai#page=7))",
+          "Arthur Holly Compton's firsthand recollection, reproduced by the American Institute of Physics in its history of nuclear fission. ([history.aip.org](https://history.aip.org/exhibits/mod/fission/fission1/09.html?utm_source=openai))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "The object which had fallen from the sky through the roof of Mrs. Hodges' home was ... determined to be a meteorite by competent technical officials.",
-    "author": "Joseph A. Bloomer, lieutenant colonel, U.S. Air Force, memorandum concerning the Alabama meteorite, December 1954"
+    "text": "Jim, you'll be interested to know that the Italian navigator has just landed in the new world.",
+    "author": "Arthur Holly Compton, reporting the successful experiment by telephone to James B. Conant on December 2, 1942."
   },
   "onThisDay": {
-    "title": "The Meteorite That Came Through Ann Hodges’s Roof",
-    "copy": "On November 30, 1954, a meteorite fell near Sylacauga, Alabama, and one fragment crashed through the roof of Ann Hodges’s home. It struck a radio console before hitting Hodges, who survived with bruising. The Air Force investigated the unusual report, identified the recovered stone as a meteorite, and helped preserve one of the best-documented records of a human encounter with material from space."
+    "title": "The Pile Beneath the Stands Goes Critical",
+    "copy": "On December 2, 1942, beneath the University of Chicago's football stadium, Enrico Fermi and the Metallurgical Laboratory team achieved the first controlled, self-sustaining nuclear chain reaction. Chicago Pile-1 did not yet generate useful electricity or create a weapon, but it established that a reactor could sustain and regulate the process of nuclear fission."
   },
   "instrument": {
-    "title": "The Radio That Helped Reconstruct the Fall",
-    "copy": "The console radio was not a scientific instrument, but it became an important physical witness to the event. Accounts describe the meteorite striking the radio before reaching Ann Hodges. Along with the roof damage, the recovered stone, eyewitness reports, and Air Force examination, the damaged household object helped establish the documented path of the impact."
+    "title": "The Counters That Heard the Reactor Begin",
+    "copy": "The decisive evidence came from the pile's monitoring instruments and the laboratory notebook that recorded their changing response. As the reaction approached self-sustaining operation, the instruments registered the growing neutron activity; the preserved record showed that the reaction had continued rather than fading away."
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-02"
 };

@@ -2793,19 +2793,64 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "John Wolfe and Tom Gehrels",
+      "exactHistoricalDate": "December 3, 1973, local U.S. time; closest approach occurred at 02:26 UTC on December 4, 1973",
+      "headline": "Pioneer 10 Gives Jupiter Its First Close Visitor",
+      "deck": "NASA’s Pioneer 10 became the first spacecraft to explore Jupiter at close range, surviving the planet’s severe radiation environment and returning humanity’s first close-up views of the Jovian system.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "Pioneer 10 passed approximately 81,000 miles (130,000 kilometers) above Jupiter’s cloud tops while mission control monitored the encounter from NASA Ames Research Center in California.",
+      "lore": "After launching from Cape Canaveral on March 2, 1972, Pioneer 10 became the first spacecraft to cross the main asteroid belt before reaching Jupiter.",
+      "body": "<p>On December 3, 1973, local U.S. time, Pioneer 10 reached Jupiter—the first spacecraft to do so. Its closest approach occurred at 02:26 UTC on December 4, as the probe passed approximately 81,000 miles (130,000 kilometers) above the planet’s cloud tops.</p><p>The spacecraft carried 11 scientific instruments for imaging, magnetic-field measurements, plasma studies, radiation observations, and atmospheric investigation. Its imaging photopolarimeter produced close-up views of Jupiter and recorded images of Ganymede, Callisto, and Europa. Pioneer 10 also measured Jupiter’s magnetic environment, radiation belts, atmosphere, and surrounding particle environment.</p><p>Mission planners had specifically feared that Jupiter’s intense radiation might disable or destroy the spacecraft. Instead, Pioneer 10 transmitted data and continued onward after the flyby. “Needless to say, we’re elated,” Pioneer project scientist John Wolfe said.</p><p>The encounter demonstrated that a spacecraft could pass through Jupiter’s radiation environment, return close-range images, and make direct measurements of the planet and its moons. It did not provide a complete picture of Jupiter’s atmosphere, interior, or radiation belts; the observations were an initial reconnaissance, and NASA described the environment as more complex than anticipated. The results helped influence planning for later missions, including Pioneer 11, Voyager, and Galileo.</p>",
+      "wrongBelief": "Mission planners were concerned that Jupiter’s intense radiation environment might disable or destroy Pioneer 10.",
+      "evidence": "The encounter demonstrated that Pioneer 10 could pass through Jupiter’s radiation environment, transmit data, return close-range images, and make direct measurements of Jupiter and several moons. It did not provide a complete picture of Jupiter’s atmosphere, interior, or radiation belts; the observations were an initial reconnaissance, and NASA described the environment as more complex than anticipated.",
+      "primarySource": "NASA Science, “Pioneer 10”; NASA Ames Research Center, The Astrogram, December 7, 1973; NASA, “45 Years Ago, Pioneer 10 First to Explore Jupiter”; NASA Technical Reports Server, “Pioneer 10 and 11 Mission Support”; NASA, Astronautics and Aeronautics, 1973.",
+      "editorialRecord": {
+        "publishedDate": "2026-12-03",
+        "validationScore": 98.0,
+        "verifiedClaims": [
+          "Pioneer 10 was the first spacecraft to fly past and explore Jupiter at close range. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/))",
+          "The encounter occurred on December 3, 1973, local U.S. time, with closest approach at 02:26 UTC on December 4, 1973. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/))",
+          "The spacecraft passed approximately 81,000 miles (about 130,000 kilometers) above Jupiter's cloud tops. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/))",
+          "Pioneer 10 was managed by NASA's Ames Research Center, and contemporary NASA reporting identifies Ames as the mission-control location for the encounter. ([nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/))",
+          "Pioneer 10 launched on March 2, 1972, and became the first spacecraft to traverse the main asteroid belt. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/))",
+          "The spacecraft carried 11 scientific instruments, including an imaging photopolarimeter, magnetometer, plasma and radiation instruments, and an infrared radiometer. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/))",
+          "Pioneer 10 obtained images of Jupiter, Callisto, Ganymede, and Europa. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/))",
+          "The mission measured Jupiter's magnetic environment, radiation environment, atmosphere, and surrounding particle and plasma conditions. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/))",
+          "Mission planners were concerned about Jupiter's intense radiation, and the spacecraft's survival margin was small. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1973.pdf))",
+          "The quotation “Needless to say, we’re elated” is accurately attributed to John Wolfe, the Pioneer project scientist. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1973.pdf))",
+          "The article appropriately characterizes the encounter as an initial reconnaissance rather than a complete account of Jupiter's atmosphere, interior, or radiation belts.",
+          "The imaging-photopolarimeter description is supported: it produced early close-up views, studied reflected sunlight in Jupiter's upper atmosphere, and produced comparatively low-resolution images. ([history.arc.nasa.gov](https://history.arc.nasa.gov/Astrogram/astrogram_1973_12.pdf))"
+        ],
+        "warnings": [
+          "The article's statement that the encounter 'helped influence planning' for Pioneer 11, Voyager, and Galileo is historically reasonable, but the degree of influence is not quantified. NASA documentation directly supports Pioneer 11 retargeting and the broader significance for later outer-solar-system missions. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1973.pdf))",
+          "The phrase 'surviving the planet’s severe radiation environment' is supported, though Pioneer 10 did experience radiation-related effects, including the loss of some imaging capability. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1973.pdf))"
+        ],
+        "researchSources": [
+          "NASA Science, “Pioneer 10,” mission history and encounter data. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/?utm_source=openai))",
+          "NASA Ames Research Center, The Astrogram, December 7, 1973, contemporary account of Pioneer 10’s Jupiter encounter and imaging program. ([history.arc.nasa.gov](https://history.arc.nasa.gov/Astrogram/astrogram_1973_12.pdf?utm_source=openai#page=1))",
+          "NASA, “45 Years Ago, Pioneer 10 First to Explore Jupiter,” historical mission summary. ([nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/?utm_source=openai))",
+          "NASA Technical Reports Server, “Pioneer 10 and 11 Mission Support,” contemporary engineering and scientific summary of the encounter. ([ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19740007733/downloads/19740007733.pdf?utm_source=openai#page=33))",
+          "NASA, Astronautics and Aeronautics, 1973, contemporary chronology of the flyby and mission-control response. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1973.pdf?utm_source=openai#page=318))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "Jim, you'll be interested to know that the Italian navigator has just landed in the new world.",
-    "author": "Arthur Holly Compton, reporting the successful experiment by telephone to James B. Conant on December 2, 1942."
+    "text": "“Needless to say, we’re elated.”",
+    "author": "John Wolfe, Pioneer project scientist"
   },
   "onThisDay": {
-    "title": "The Pile Beneath the Stands Goes Critical",
-    "copy": "On December 2, 1942, beneath the University of Chicago's football stadium, Enrico Fermi and the Metallurgical Laboratory team achieved the first controlled, self-sustaining nuclear chain reaction. Chicago Pile-1 did not yet generate useful electricity or create a weapon, but it established that a reactor could sustain and regulate the process of nuclear fission."
+    "title": "Pioneer 10 Gives Jupiter Its First Close Visitor",
+    "copy": "On December 3, 1973, Pioneer 10 reached Jupiter—the first spacecraft ever to do so. After crossing the asteroid belt, the small NASA probe passed above the planet’s cloud tops, survived its intense radiation environment, and returned humanity’s first close-up views of Jupiter and several of its moons. The encounter transformed Jupiter from a telescopic world into a place explored directly by instruments."
   },
   "instrument": {
-    "title": "The Counters That Heard the Reactor Begin",
-    "copy": "The decisive evidence came from the pile's monitoring instruments and the laboratory notebook that recorded their changing response. As the reaction approached self-sustaining operation, the instruments registered the growing neutron activity; the preserved record showed that the reaction had continued rather than fading away."
+    "title": "The Imaging Photopolarimeter: Pioneer 10’s Electronic Eye",
+    "copy": "Pioneer 10’s imaging photopolarimeter produced the mission’s first close-up views of Jupiter and helped record images of Ganymede, Callisto, and Europa. NASA described it as a multipurpose instrument that also examined how sunlight was reflected by Jupiter’s upper atmosphere. Its pictures were not as detailed as later spacecraft images, but they established the first direct visual record of the Jovian system."
   },
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 };

@@ -2838,19 +2838,60 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "Charles F. Hall",
+      "exactHistoricalDate": "December 4, 1978",
+      "headline": "Pioneer Venus Takes the Long View of a Clouded Planet",
+      "deck": "Pioneer Venus 1 entered orbit around Venus, beginning the first American orbital investigation of the planet and a mission that ultimately lasted about 14 years.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "No image accompanies this edition.",
+      "lore": "From elliptical orbit, Pioneer Venus 1 studied a world hidden beneath opaque clouds. Its instruments examined Venus's atmosphere, ionosphere, magnetic environment, cloud tops, surface topography, and interaction with the solar wind.",
+      "body": "<p>At 15:58 UT on December 4, 1978, Pioneer Venus 1 entered an elliptical orbit around Venus after a journey of roughly six and a half months. Operated by NASA Ames Research Center in California, the spacecraft became the first American spacecraft to orbit the planet.</p><p>Its scientific payload included a surface-radar mapper, magnetometer, ultraviolet spectrometer, infrared radiometer, plasma instruments, mass spectrometers, and radio-science experiments. Radar eventually mapped about 93 percent of the targeted surface band and identified Maxwell Montes as Venus's highest known point.</p><p>Extended observations revealed a comparatively smooth and spherical planet, dark markings in its cloud tops, nearly continuous lightning-related radio signals, and little or no intrinsic magnetic field. The mission lasted about 14 years, far beyond its documented expectation of operating for approximately one Venusian day, or 243 Earth days.</p><blockquote>“Although much more analysis is needed, early Pioneer findings seem to provide new information.”</blockquote><p>The mission demonstrated that Venus could be studied over an extended period from orbit and provided evidence about its environment. It did not, by itself, establish a complete explanation of the planet's origin, evolution, or climate; NASA's early findings release cautioned that substantially more analysis was still required.</p>",
+      "wrongBelief": "The documented mission expectation was that Pioneer Venus 1 would operate for only about one Venusian day, approximately 243 Earth days.",
+      "evidence": "The orbital insertion was recorded at 15:58 UT on December 4, 1978. Subsequent instrument data demonstrated that Venus could be studied over an extended period from orbit: radar mapped much of the visible surface, magnetic measurements showed little intrinsic magnetic field, and optical and radio observations documented cloud-top structure and lightning-related activity. These observations characterized Venus's environment but did not establish a complete explanation of the planet's origin, evolution, or climate.",
+      "primarySource": "NASA Science, \"Pioneer Venus 1\"; NASA History, John Uri, \"40 Years Ago, Pioneers Encounter Venus\"; NASA History Program Office, Beyond Earth: A Chronicle of Deep Space Exploration, 1958–2016; NASA News Release 79-13, \"Early Findings from Pioneer Venus,\" February 5, 1979.",
+      "editorialRecord": {
+        "publishedDate": "2026-12-04",
+        "validationScore": 98.0,
+        "verifiedClaims": [
+          "The date, time, and event are correct: Pioneer Venus 1 entered elliptical orbit around Venus at 15:58 UT on December 4, 1978. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "Calling it the first American spacecraft to orbit Venus is accurate. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "NASA Ames Research Center managed the project, and Charles F. Hall was the project manager until 1980. ([nasa.gov](https://www.nasa.gov/history/40-years-ago-pioneers-encounter-venus/))",
+          "The roughly six-and-a-half-month journey and the listed scientific instruments are supported by NASA's mission chronology and instrument summary. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "The radar mapped approximately 93 percent of the targeted surface band and identified Maxwell Montes as Venus's highest point. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "The descriptions of Venus as comparatively smooth and spherical, the cloud-top dark markings, near-continuous lightning activity, weak or absent intrinsic magnetic field, and solar-wind interaction are supported. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "The mission's approximately 14-year duration and the original expectation of one Venusian day, approximately 243 Earth days, are accurately stated. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "The article appropriately limits the mission's conclusions and does not claim that Pioneer Venus 1 alone explained Venus's origin, evolution, or climate.",
+          "The radar instrument copy accurately summarizes the mapping results and Maxwell Montes finding. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))"
+        ],
+        "warnings": [
+          "The phrase \"active cloud tops\" is a concise editorial characterization rather than NASA's exact wording, but it is supported by the reported ultraviolet cloud markings and nearly continuous lightning activity. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "The phrase \"surface hidden from ordinary cameras\" is figurative; Venus's opaque clouds prevented ordinary visual observation of the surface, while Pioneer Venus 1 used radar to map it. It is not materially misleading. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))"
+        ],
+        "researchSources": [
+          "NASA Science, \"Pioneer Venus 1\" — mission chronology, instruments, orbital insertion, mapping results, and mission duration. ([science.nasa.gov](https://science.nasa.gov/mission/pioneer-venus-1/))",
+          "NASA History, John Uri, \"40 Years Ago, Pioneers Encounter Venus\" — mission context, documented expectations, scientific results, and project leadership. ([nasa.gov](https://www.nasa.gov/history/40-years-ago-pioneers-encounter-venus/))",
+          "NASA History Program Office, Beyond Earth: A Chronicle of Deep Space Exploration, 1958–2016 — dated mission chronology and instrument summary. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf?utm_source=openai#page=167))",
+          "NASA News Release 79-13, \"Early Findings from Pioneer Venus,\" February 5, 1979 — contemporaneous account of early results and remaining uncertainty. ([ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19790074514/downloads/19790074514.pdf#page=1))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "“Needless to say, we’re elated.”",
-    "author": "John Wolfe, Pioneer project scientist"
+    "text": "“Although much more analysis is needed, early Pioneer findings seem to provide new information.”",
+    "author": "NASA News Release 79-13, \"Early Findings from Pioneer Venus,\" February 5, 1979"
   },
   "onThisDay": {
-    "title": "Pioneer 10 Gives Jupiter Its First Close Visitor",
-    "copy": "On December 3, 1973, Pioneer 10 reached Jupiter—the first spacecraft ever to do so. After crossing the asteroid belt, the small NASA probe passed above the planet’s cloud tops, survived its intense radiation environment, and returned humanity’s first close-up views of Jupiter and several of its moons. The encounter transformed Jupiter from a telescopic world into a place explored directly by instruments."
+    "title": "Pioneer Venus Takes the Long View of a Clouded Planet",
+    "copy": "On December 4, 1978, NASA's Pioneer Venus 1 slipped into orbit around Venus—the first American spacecraft to do so. From above the planet's opaque clouds, it began gathering the long-duration measurements that would reveal a surprisingly smooth world, a weak magnetic environment, active cloud tops, and a surface hidden from ordinary cameras."
   },
   "instrument": {
-    "title": "The Imaging Photopolarimeter: Pioneer 10’s Electronic Eye",
-    "copy": "Pioneer 10’s imaging photopolarimeter produced the mission’s first close-up views of Jupiter and helped record images of Ganymede, Callisto, and Europa. NASA described it as a multipurpose instrument that also examined how sunlight was reflected by Jupiter’s upper atmosphere. Its pictures were not as detailed as later spacecraft images, but they established the first direct visual record of the Jovian system."
+    "title": "The Radar That Saw Through Venus's Clouds",
+    "copy": "Pioneer Venus 1's surface-radar mapper made it possible to chart Venus's hidden topography. Its measurements covered about 93 percent of the mission's target surface band, showing broad flat regions and high mountain-like features, including Maxwell Montes, the planet's highest known point."
   },
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 };

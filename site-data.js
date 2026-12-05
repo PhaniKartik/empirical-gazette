@@ -2879,19 +2879,58 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "Richard L. Wexelblat",
+      "exactHistoricalDate": "December 5, 1965",
+      "headline": "When Computer Science Earned a Doctoral Name",
+      "deck": "At the University of Pennsylvania, Richard L. Wexelblat presented a dissertation associated with the first doctoral degree explicitly designated \"computer science.\"",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "Richard L. Wexelblat's doctoral milestone took place at the University of Pennsylvania's Moore School of Electrical Engineering in Philadelphia.",
+      "lore": "The milestone connected the University of Pennsylvania's computing legacy with the institutional recognition of computer science as a distinct field of advanced study.",
+      "body": "<p>On December 5, 1965, Richard L. Wexelblat completed and presented <em>The Development and Mechanization of a Problem Solving Facility</em> through the University of Pennsylvania's Moore School of Electrical Engineering and its graduate program in computer and information science.</p><p>The event is documented as an early institutional milestone in the recognition of computer science as a distinct academic discipline. Wexelblat's University of Pennsylvania diploma was documented as the first to carry the designation \"computer science,\" even though earlier doctoral researchers had already worked on computing-related subjects.</p><blockquote>The Development and Mechanization of a Problem Solving Facility</blockquote><p>Wexelblat's research concerned computer-based assistance for human problem solving and information retrieval. The record demonstrates an important naming and institutional milestone for the discipline, but it does not demonstrate that Wexelblat was the first person anywhere to earn a doctorate involving computers or that his work was the first doctoral research on computing.</p>",
+      "wrongBelief": "That the milestone necessarily represented the first doctorate involving computers anywhere; the documented record distinguishes the first diploma designation \"computer science\" from earlier doctoral work on computing-related subjects.",
+      "evidence": "The December 1965 dissertation record, the University of Pennsylvania affiliation, and the historical account that Wexelblat's diploma bore the words \"computer science\" demonstrate an important naming and institutional milestone. They do not demonstrate that Wexelblat was the first person anywhere to earn a doctorate involving computers or that his work was the first doctoral research on computing.",
+      "primarySource": "Richard L. Wexelblat, \"The Development and Mechanization of a Problem Solving Facility,\" Ph.D. dissertation, University of Pennsylvania, December 1965.",
+      "editorialRecord": {
+        "publishedDate": "2026-12-05",
+        "validationScore": 94.0,
+        "verifiedClaims": [
+          "Richard L. Wexelblat is the correct person.",
+          "December 5, 1965, is the documented date of the dissertation presentation.",
+          "The University of Pennsylvania's Moore School of Electrical Engineering in Philadelphia is the correct institutional and geographic setting.",
+          "The dissertation title is correctly given as \"The Development and Mechanization of a Problem Solving Facility.\"",
+          "The account that Wexelblat's Penn diploma was documented as the first to carry the designation \"computer science\" is supported when stated with the article's qualifications.",
+          "The article correctly distinguishes this naming and institutional milestone from the first doctoral research involving computers generally.",
+          "The description of the research as involving computer-assisted human problem solving and information retrieval is supported by the associated technical record.",
+          "The historical significance is presented cautiously and does not claim that Wexelblat was the first person to conduct doctoral research involving computers."
+        ],
+        "warnings": [
+          "The priority claim should remain carefully qualified. Historical sources support that Wexelblat's University of Pennsylvania diploma was documented as the first to carry the designation \"computer science,\" but other accounts identify earlier computing-related doctoral degrees with different institutional or disciplinary designations. The article appropriately limits the claim in most places, but the deck's wording could still be read too broadly.",
+          "The phrase \"graduate program in computer and information science\" is serviceable, but the period terminology was more precisely the University of Pennsylvania's Graduate Group in Computer and Information Science.",
+          "The ENIAC instrument copy makes a mildly teleological claim that Penn's computing legacy \"expanded ... to establishing computer science.\" The institutional connection is historically reasonable, but the wording should not imply that ENIAC directly caused the creation of the field."
+        ],
+        "researchSources": [
+          "Richard L. Wexelblat, \"The Development and Mechanization of a Problem Solving Facility,\" Ph.D. dissertation, University of Pennsylvania, December 1965. The dissertation is cited in a contemporary technical bibliography. ([citeseerx.ist.psu.edu](https://citeseerx.ist.psu.edu/document?doi=fc02999396885ff876d06cb401213897b938bdb4&repid=rep1&type=pdf&utm_source=openai#page=35))",
+          "Richard L. Wexelblat, \"A Problem Solving Facility,\" Moore School of Electrical Engineering, University of Pennsylvania, technical report dated July 20, 1965; its abstract records the purpose and scope of the research. ([invisible-island.net](https://www.invisible-island.net/personal/bios/rlw.html?utm_source=openai))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "“Although much more analysis is needed, early Pioneer findings seem to provide new information.”",
-    "author": "NASA News Release 79-13, \"Early Findings from Pioneer Venus,\" February 5, 1979"
+    "text": "The Development and Mechanization of a Problem Solving Facility",
+    "author": "Richard L. Wexelblat, title of his University of Pennsylvania doctoral dissertation, December 1965"
   },
   "onThisDay": {
-    "title": "Pioneer Venus Takes the Long View of a Clouded Planet",
-    "copy": "On December 4, 1978, NASA's Pioneer Venus 1 slipped into orbit around Venus—the first American spacecraft to do so. From above the planet's opaque clouds, it began gathering the long-duration measurements that would reveal a surprisingly smooth world, a weak magnetic environment, active cloud tops, and a surface hidden from ordinary cameras."
+    "title": "When Computer Science Earned a Doctoral Name",
+    "copy": "On December 5, 1965, Richard L. Wexelblat completed the dissertation that the University of Pennsylvania recorded under the emerging name \"computer science.\" The milestone did not begin doctoral research with computers, but it helped give that research a recognized academic home."
   },
   "instrument": {
-    "title": "The Radar That Saw Through Venus's Clouds",
-    "copy": "Pioneer Venus 1's surface-radar mapper made it possible to chart Venus's hidden topography. Its measurements covered about 93 percent of the mission's target surface band, showing broad flat regions and high mountain-like features, including Maxwell Montes, the planet's highest known point."
+    "title": "The ENIAC Legacy Behind the Degree",
+    "copy": "Wexelblat's milestone occurred at the University of Pennsylvania, the institution associated with ENIAC, one of the earliest large-scale electronic general-purpose computers. By 1965, the university's computing legacy had expanded beyond building machines to establishing computer science as a field of advanced study."
   },
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 };

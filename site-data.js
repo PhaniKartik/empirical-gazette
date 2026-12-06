@@ -2918,19 +2918,58 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "John P. Hagen",
+      "exactHistoricalDate": "December 6, 1957",
+      "headline": "The Vanguard That Fell Back to Earth",
+      "deck": "America’s first attempt to orbit a satellite with the complete three-stage Vanguard vehicle ended seconds after liftoff at Cape Canaveral.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "Vanguard Test Vehicle 3 lifted only a few feet before losing first-stage thrust and falling back onto the launch stand.",
+      "lore": "TV-3 was the first Vanguard vehicle with all three stages powered and the first Vanguard configuration intended for orbital capability.",
+      "body": "<p>On December 6, 1957, Vanguard Test Vehicle 3 launched from Complex 18A at Cape Canaveral, Florida, during the International Geophysical Year. The mission marked the first U.S. attempt to place a satellite in orbit using the complete, three-stage Vanguard vehicle.</p><p>The countdown was described as normal, but roughly two seconds after liftoff the first stage lost thrust. The rocket rose only a few feet before settling back onto the launch stand, where it exploded. The small satellite was thrown clear and recovered from the launch area, but it was too badly damaged for another launch.</p><p>The satellite was intended to gather information about atmospheric density and Earth’s shape while allowing engineers to evaluate thermal design and solar-cell life. Because the launch vehicle failed almost immediately, none of those planned orbital observations could be made. The public failure demonstrated the technical and organizational difficulties surrounding the early American space program and helped influence the political background to the creation of NASA in 1958.</p>",
+      "wrongBelief": "The documented mission expectation was that the minimal satellite would reach orbit and provide information about atmospheric density and Earth’s shape while also testing satellite thermal design and solar-cell life.",
+      "evidence": "The launch records and contemporary government report show that TV-3 lost first-stage thrust almost immediately, fell back onto the pad, and was destroyed. The preliminary report issued on December 6, 1957, said the precise cause had not yet been established; later Vanguard histories identified improper engine start as the first-stage failure mechanism. The event therefore demonstrated a launch-vehicle failure, not a result from the satellite’s planned atmospheric, geodetic, thermal, or solar-cell observations.",
+      "primarySource": "U.S. Department of State, Foreign Relations of the United States, 1955–1957, memorandum from Acting Secretary of Defense Donald A. Quarles to President Dwight D. Eisenhower, December 6, 1957; NASA, KSC Historical Report No. 1; NASA, Vanguard: A History.",
+      "editorialRecord": {
+        "publishedDate": "2026-12-06",
+        "validationScore": 97.0,
+        "verifiedClaims": [
+          "The date, launch site, vehicle designation, and identification of John P. Hagen are consistent with the dossier and NASA historical records. ([nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/?utm_source=openai))",
+          "TV-3 was the first complete Vanguard vehicle with three live stages and was the first complete Vanguard configuration intended to test orbital capability. ([nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html?utm_source=openai))",
+          "The vehicle lifted only a few feet, lost first-stage thrust shortly after liftoff, fell back onto the launch stand or pad, and exploded. ([nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/?utm_source=openai))",
+          "The satellite was thrown clear, recovered, and too badly damaged for reuse. ([nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/?utm_source=openai))",
+          "The satellite's planned objectives included measurements related to atmospheric density and Earth's shape, plus evaluation of thermal design and solar-cell life. ([nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html?utm_source=openai))",
+          "The article correctly distinguishes the launch-vehicle failure from the satellite's planned orbital observations and does not claim that the failed mission produced those observations.",
+          "The statement that the failure contributed to the political circumstances leading to NASA's creation in 1958 is supported as a qualified historical interpretation, not presented as the sole cause. ([nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/?utm_source=openai))",
+          "The primary-source references are appropriate and support the article's central claims."
+        ],
+        "warnings": [
+          "The quotation is a shortened excerpt from the official report. The complete sentence says the countdown was normal \"after an early hold near the beginning of the count.\" The article's wording is technically verbatim but omits that qualification without an ellipsis, which slightly reduces context. ([history.state.gov](https://history.state.gov//historicaldocuments/frus1955-57v11/d356?utm_source=openai))",
+          "Official sources vary slightly on the elapsed time before thrust loss, describing it as less than one second or about two seconds. The article's \"roughly two seconds\" is supported by the contemporary government report and NASA launch records. ([history.state.gov](https://history.state.gov//historicaldocuments/frus1955-57v11/d356?utm_source=openai))"
+        ],
+        "researchSources": [
+          "U.S. Department of State, Foreign Relations of the United States, 1955–1957, memorandum from Acting Secretary of Defense Donald A. Quarles to President Eisenhower, December 6, 1957. ([history.state.gov](https://history.state.gov/historicaldocuments/frus1955-57v11/d356?utm_source=openai))",
+          "NASA, KSC Historical Report No. 1, summary of launchings before October 1958, recording the TV-3 launch time, launch site, and failure. ([ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf?attachment=true&utm_source=openai#page=140))",
+          "NASA, Vanguard: A History, appendix listing TV-3's objectives and launch result. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4202.pdf?utm_source=openai#page=302))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "The Development and Mechanization of a Problem Solving Facility",
-    "author": "Richard L. Wexelblat, title of his University of Pennsylvania doctoral dissertation, December 1965"
+    "text": "“The countdown for the TV–3 Vanguard launching on 6 December 1957 was quite normal.”",
+    "author": "Preliminary report quoted in a memorandum from Acting Secretary of Defense Donald A. Quarles to President Dwight D. Eisenhower, December 6, 1957."
   },
   "onThisDay": {
-    "title": "When Computer Science Earned a Doctoral Name",
-    "copy": "On December 5, 1965, Richard L. Wexelblat completed the dissertation that the University of Pennsylvania recorded under the emerging name \"computer science.\" The milestone did not begin doctoral research with computers, but it helped give that research a recognized academic home."
+    "title": "The Vanguard That Fell Back to Earth",
+    "copy": "On December 6, 1957, America’s Vanguard TV-3 rose only a few feet from its Cape Canaveral launch stand before its first stage lost thrust. The rocket crashed and exploded, ending the first U.S. attempt to place a Vanguard satellite in orbit—but leaving behind a sharply documented lesson in the hazards of early spaceflight."
   },
   "instrument": {
-    "title": "The ENIAC Legacy Behind the Degree",
-    "copy": "Wexelblat's milestone occurred at the University of Pennsylvania, the institution associated with ENIAC, one of the earliest large-scale electronic general-purpose computers. By 1965, the university's computing legacy had expanded beyond building machines to establishing computer science as a field of advanced study."
+    "title": "The Six-Inch Sphere That Never Reached Orbit",
+    "copy": "TV-3 carried a small satellite intended to support measurements of atmospheric density and Earth’s shape, along with tests of thermal design and solar-cell endurance. The launch failure meant that none of those planned orbital observations could be made; the damaged sphere was recovered from the launch site instead."
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 };

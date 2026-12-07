@@ -2957,19 +2957,63 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "Harrison H. Schmitt",
+      "exactHistoricalDate": "December 7, 1972",
+      "headline": "Apollo 17 Lights the Night on Its Way to the Moon",
+      "deck": "A delayed Saturn V launch began NASA’s final crewed lunar-landing mission and carried the first professional scientist bound for the Moon.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "No image for this edition.",
+      "lore": "Apollo 17 was the only nighttime launch in the Apollo program and the first nighttime launch of a Saturn V.",
+      "body": "<p>At 12:33 a.m. EST on December 7, 1972, a Saturn V lifted off from Launch Complex 39A at Kennedy Space Center, Florida, carrying commander Eugene A. Cernan, command module pilot Ronald E. Evans, and lunar module pilot Harrison H. Schmitt. Schmitt, a geologist, became the first trained scientist assigned to walk on the Moon.</p><p>The launch followed a two-hour-and-40-minute delay caused by a failure in the automatic countdown sequencer. Despite the delay, Apollo 17 reached Earth parking orbit approximately 11 minutes and 53 seconds after liftoff. The Saturn V’s third stage later performed translunar injection, sending the crew toward the Moon.</p><p>Apollo 17 was the sixth and final Apollo lunar-landing mission. Its planned scientific work included geological investigation of the Taurus-Littrow region, deployment of lunar-surface experiments, and orbital observations. The mission later landed at Taurus-Littrow on December 11 and returned 110.4 kilograms of lunar material to Earth before splashing down on December 19.</p><blockquote>The Apollo 17 mission has achieved all the assigned primary objectives.</blockquote><p>That later assessment, issued by Apollo Program director Rocco A. Petrone, describes the completed mission. The December 7 launch itself demonstrated that the vehicle and mission plan had successfully begun the lunar expedition; it did not, by itself, establish the mission’s later geological findings or prove that every planned scientific objective would be achieved.</p>",
+      "wrongBelief": "Mission planners expected that a daylight launch during the December window could leave the spacecraft in Earth’s shadow for too long, producing unacceptable cooling.",
+      "evidence": "The launch record demonstrates that Apollo 17 lifted off successfully despite the countdown delay, entered Earth orbit, and later completed translunar injection. Those events show that the vehicle and mission plan successfully began the lunar expedition. The launch itself did not demonstrate the mission’s later geological findings or prove that every planned scientific objective would be achieved; those conclusions depended on observations and returned data gathered after December 7.",
+      "primarySource": [
+        "NASA, Apollo 17 Mission Report, 1973.",
+        "NASA, Apollo 17 Post Launch Mission Operations Report, December 19, 1972.",
+        "NASA, Apollo 17 Press Kit, November 14, 1972.",
+        "NASA, Apollo 17 Mission Details.",
+        "NASA, Apollo 17 Mission Commentary and flight transcripts."
+      ],
+      "editorialRecord": {
+        "publishedDate": "2026-12-07",
+        "validationScore": 100.0,
+        "verifiedClaims": [
+          "The December 7, 1972 date, 12:33 a.m. EST launch time, Launch Complex 39A location, and crew are correct. ([nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17-mission-details/?utm_source=openai))",
+          "Apollo 17 was the sixth and final Apollo lunar-landing mission, and its Saturn V launch was the first nighttime Saturn V liftoff and the only nighttime launch of the Apollo program. ([science.nasa.gov](https://science.nasa.gov/resource/apollo-17-launch/?utm_source=openai))",
+          "Harrison H. Schmitt was a geologist and the first scientist-astronaut to land on the Moon. ([nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17-mission-details/?utm_source=openai))",
+          "The two-hour-and-40-minute delay resulted from a failure in the automatic countdown sequencer. Earth parking orbit was reached approximately 11 minutes and 53 seconds after launch, and the S-IVB subsequently performed translunar injection. ([ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19730015117/downloads/19730015117.pdf?utm_source=openai#page=13))",
+          "The Taurus-Littrow landing, December 11, 1972 splashdown, and return of 110.4 kilograms of lunar material are accurately stated. ([nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17-mission-details/?utm_source=openai))",
+          "The description of the planned scientific objectives is supported by NASA mission documentation. ([nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17-mission-details/?utm_source=openai))",
+          "The quotation attributed to Rocco A. Petrone is accurately transcribed and correctly presented as a post-mission assessment rather than evidence available at launch. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap17fj/pdf/a17_miss-op-report.pdf?utm_source=openai#page=47))",
+          "The Scientific Instrument Module description is historically supported; Apollo 17 carried panoramic and mapping cameras, a lunar sounder, an infrared scanning radiometer, and a far-ultraviolet spectrometer. ([nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo17info.html?utm_source=openai))"
+        ],
+        "warnings": [],
+        "researchSources": [
+          "NASA, Apollo 17 Mission Report, 1973. ([ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19730015117/downloads/19730015117.pdf?utm_source=openai#page=13))",
+          "NASA, Apollo 17 Post Launch Mission Operations Report, December 19, 1972. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap17fj/pdf/a17_miss-op-report.pdf?utm_source=openai#page=47))",
+          "NASA, Apollo 17 Press Kit, November 14, 1972. ([science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/Apollo_17.pdf?emrc=661cad104f3ad&utm_source=openai#page=25))",
+          "NASA, Apollo 17 Mission Details. ([nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17-mission-details/?utm_source=openai))",
+          "NASA, Apollo 17 Mission Commentary and flight transcripts. ([nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/01/as17-pao.pdf?emrc=fa5fe0&utm_source=openai#page=1))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "“The countdown for the TV–3 Vanguard launching on 6 December 1957 was quite normal.”",
-    "author": "Preliminary report quoted in a memorandum from Acting Secretary of Defense Donald A. Quarles to President Dwight D. Eisenhower, December 6, 1957."
+    "text": "The Apollo 17 mission has achieved all the assigned primary objectives.",
+    "author": "Rocco A. Petrone, Apollo Program director"
   },
   "onThisDay": {
-    "title": "The Vanguard That Fell Back to Earth",
-    "copy": "On December 6, 1957, America’s Vanguard TV-3 rose only a few feet from its Cape Canaveral launch stand before its first stage lost thrust. The rocket crashed and exploded, ending the first U.S. attempt to place a Vanguard satellite in orbit—but leaving behind a sharply documented lesson in the hazards of early spaceflight."
+    "title": "Apollo 17 Lights the Night on Its Way to the Moon",
+    "copy": "On December 7, 1972, a Saturn V rose from Kennedy Space Center carrying Eugene Cernan, Ronald Evans, and geologist Harrison Schmitt. The delayed launch became the first nighttime liftoff of a Saturn V—and the opening moment of Apollo's final lunar-landing mission."
   },
   "instrument": {
-    "title": "The Six-Inch Sphere That Never Reached Orbit",
-    "copy": "TV-3 carried a small satellite intended to support measurements of atmospheric density and Earth’s shape, along with tests of thermal design and solar-cell endurance. The launch failure meant that none of those planned orbital observations could be made; the damaged sphere was recovered from the launch site instead."
+    "title": "The Apollo 17 Scientific Instrument Module",
+    "copy": "Mounted in the command and service module, Apollo 17's Scientific Instrument Module carried tools for observing the Moon and its environment from orbit, including panoramic and mapping cameras, a lunar sounder, an infrared scanning radiometer, and a far-ultraviolet spectrometer. These instruments extended the mission's scientific reach beyond the astronauts' work on the lunar surface."
   },
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 };

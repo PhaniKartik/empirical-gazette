@@ -3001,19 +3001,56 @@ window.GAZETTE_DATA = {
         "imageSource": null,
         "imageUrl": null
       }
+    },
+    {
+      "scientist": "Dwight D. Eisenhower",
+      "exactHistoricalDate": "December 8, 1953",
+      "headline": "The Atom Enters Diplomacy",
+      "deck": "Eisenhower proposes an international agency for the peaceful uses of atomic energy before the United Nations General Assembly.",
+      "wikiImage": null,
+      "fallbackSvg": null,
+      "caption": "Dwight D. Eisenhower addresses the eighth session of the United Nations General Assembly in New York City on December 8, 1953.",
+      "lore": "The address presented international cooperation as a way to confront the dangers of atomic stockpiles while directing atomic materials toward peaceful purposes.",
+      "body": "<p>On December 8, 1953, President Dwight D. Eisenhower addressed the eighth session of the United Nations General Assembly in New York City. He proposed an international atomic energy agency devoted to peaceful uses of atomic energy.</p><p>Eisenhower urged nations principally involved in atomic affairs to make joint contributions of uranium and fissionable material to such an agency. He connected atomic science with possible applications in power generation, agriculture, and medicine at the level of international policy.</p><blockquote>“The United States pledges before you—and therefore before the world—its determination to help solve the fearful atomic dilemma.”</blockquote><p>The speech did not create the agency on the spot. Later negotiations followed, the IAEA Statute was approved in 1956, and the statute entered into force on July 29, 1957. The address therefore helped influence the formation of an institution for international cooperation over atomic energy without itself ending the nuclear arms race or guaranteeing peaceful use.</p>",
+      "wrongBelief": "The contemporary atomic arms buildup was understood as a “fearful trend,” with the possibility of surprise attack followed by devastating retaliation treated as the central danger requiring an international response.",
+      "evidence": "The address demonstrated Eisenhower’s proposal for an international atomic energy agency and identified the peaceful allocation of atomic materials as its intended purpose. Later institutional records document that the proposal helped form the basis of the IAEA Statute. The evidence does not demonstrate that the speech ended the nuclear arms race, eliminated weapons programs, or by itself guaranteed peaceful use of atomic energy.",
+      "primarySource": "Dwight D. Eisenhower, “Address Before the General Assembly of the United Nations on Peaceful Uses of Atomic Energy,” December 8, 1953; United Nations General Assembly records for the 470th plenary meeting, December 8, 1953; International Atomic Energy Agency archival records on Eisenhower’s “Atoms for Peace” speech and adoption of the IAEA Statute.",
+      "editorialRecord": {
+        "publishedDate": "2026-12-08",
+        "validationScore": 97.0,
+        "verifiedClaims": [
+          "Eisenhower addressed the eighth session of the United Nations General Assembly in New York City on December 8, 1953. ([presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/address-before-the-general-assembly-the-united-nations-peaceful-uses-atomic-energy-new))",
+          "He proposed an International Atomic Energy Agency under United Nations auspices and called for joint contributions of normal uranium and fissionable materials. ([presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/address-before-the-general-assembly-the-united-nations-peaceful-uses-atomic-energy-new))",
+          "The speech explicitly linked peaceful atomic applications to agriculture, medicine, and electrical power generation. ([presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/address-before-the-general-assembly-the-united-nations-peaceful-uses-atomic-energy-new))",
+          "The article correctly distinguishes the 1953 proposal from the later creation of the IAEA. The Statute was approved in 1956 and entered into force on July 29, 1957. ([archives-catalogue.iaea.org](https://archives-catalogue.iaea.org/Search6/search/simple?utm_source=openai))",
+          "The article does not exaggerate the speech's effects by claiming that it ended the nuclear arms race or guaranteed peaceful use.",
+          "The headline, deck, caption, lore, instrument text, and overall significance are consistent with the dossier and the primary record."
+        ],
+        "warnings": [
+          "The wrongBelief wording may imply a broad contemporary consensus that the arms buildup was understood in precisely those terms. The primary evidence directly supports Eisenhower's own characterization of the buildup as a “fearful trend” and his discussion of surprise attack and devastating retaliation; “Eisenhower framed the danger” would be more precise. ([presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/address-before-the-general-assembly-the-united-nations-peaceful-uses-atomic-energy-new))",
+          "For maximum precision, the article could state that the IAEA Statute was approved on October 23, 1956, rather than only saying “approved in 1956.” ([archives-catalogue.iaea.org](https://archives-catalogue.iaea.org/Search6/search/simple?utm_source=openai))"
+        ],
+        "researchSources": [
+          "Dwight D. Eisenhower, “Address Before the General Assembly of the United Nations on Peaceful Uses of Atomic Energy,” December 8, 1953; transcript preserved by the American Presidency Project and related presidential-document collections. ([ushistory.education](https://ushistory.education/historical-documents/eisenhower-atoms-for-peace/?utm_source=openai))",
+          "United Nations General Assembly records for the 470th plenary meeting, December 8, 1953. ([digitallibrary.un.org](https://digitallibrary.un.org/record/800386/files/A_C-1_SR-707-EN.pdf?utm_source=openai#page=1))",
+          "International Atomic Energy Agency Archives, “Eisenhower’s ‘Atoms for Peace’ speech” and records on adoption of the IAEA Statute. ([archives-catalogue.iaea.org](https://archives-catalogue.iaea.org/Search6/search/simple?utm_source=openai))"
+        ],
+        "imageSource": null,
+        "imageUrl": null
+      }
     }
   ],
   "dailyQuote": {
-    "text": "The Apollo 17 mission has achieved all the assigned primary objectives.",
-    "author": "Rocco A. Petrone, Apollo Program director"
+    "text": "“The United States pledges before you—and therefore before the world—its determination to help solve the fearful atomic dilemma.”",
+    "author": "Dwight D. Eisenhower, address to the United Nations General Assembly, December 8, 1953"
   },
   "onThisDay": {
-    "title": "Apollo 17 Lights the Night on Its Way to the Moon",
-    "copy": "On December 7, 1972, a Saturn V rose from Kennedy Space Center carrying Eugene Cernan, Ronald Evans, and geologist Harrison Schmitt. The delayed launch became the first nighttime liftoff of a Saturn V—and the opening moment of Apollo's final lunar-landing mission."
+    "title": "The Atom Enters Diplomacy",
+    "copy": "On December 8, 1953, President Dwight D. Eisenhower stood before the United Nations General Assembly and proposed an international agency devoted to the peaceful uses of atomic energy. His “Atoms for Peace” address did not create that agency on the spot, but it helped set later negotiations in motion; the International Atomic Energy Agency’s statute took effect in 1957."
   },
   "instrument": {
-    "title": "The Apollo 17 Scientific Instrument Module",
-    "copy": "Mounted in the command and service module, Apollo 17's Scientific Instrument Module carried tools for observing the Moon and its environment from orbit, including panoramic and mapping cameras, a lunar sounder, an infrared scanning radiometer, and a far-ultraviolet spectrometer. These instruments extended the mission's scientific reach beyond the astronauts' work on the lunar surface."
+    "title": "An International Instrument for Atomic Cooperation",
+    "copy": "Eisenhower presented the proposed atomic energy agency as a shared international instrument: a body through which nations could cooperate on peaceful nuclear applications while addressing the dangers of military stockpiles. The speech described an institutional goal, not a completed organization; the IAEA would emerge only after later negotiations and a formal statute."
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 };
